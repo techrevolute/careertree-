@@ -1,0 +1,8 @@
+{
+  "name": "Copy of CareerTree+",
+  "description": "An interactive, AI-powered career guidance app for Indian students. Features stream/interest selection, dual quizzes (image & text), a career explorer, and a personal progress diary with voice input.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
